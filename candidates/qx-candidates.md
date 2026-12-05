@@ -393,3 +393,19 @@
 - [deezertidal/QuantumultX-Rewrite] yfamily（fa197a8）：6 个文件变更
 - [deezertidal/QuantumultX-Rewrite] yfamily（5e2ff8d）：6 个文件变更
 - [deezertidal/QuantumultX-Rewrite] yfamily（375d039）：6 个文件变更
+
+## 2026-12-05 上游更新
+
+- [deezertidal/QuantumultX-Rewrite] yfamily（da712af）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（92a5b25）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（ee49997）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（0507d01）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（10049f1）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（51208c2）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（d78513b）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（5d1b6ec）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（6afd2fa）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（288b911）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（fe2ca3f）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（1507ac8）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（1e58d60）：6 个文件变更
