@@ -621,3 +621,21 @@
 - [deezertidal/QuantumultX-Rewrite] yfamily（20379ad）：6 个文件变更
 - [deezertidal/QuantumultX-Rewrite] yfamily（afd1b99）：6 个文件变更
 - [deezertidal/QuantumultX-Rewrite] yfamily（0a7b952）：6 个文件变更
+
+## 2026-12-18 上游更新
+
+- [deezertidal/QuantumultX-Rewrite] yfamily（8df6d0d）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（d32f086）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（ab6474e）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（e32eb00）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（2ed89d4）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（0b8e6ee）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（00daffc）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（2c51b2d）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（5e6b770）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（5ec9fcc）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（7a4f059）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（8b0ee21）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（ba52d98）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（d3b1358）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（46dd31f）：6 个文件变更
