@@ -769,3 +769,21 @@
 ## 2026-12-25 新仓库候选
 
 - id77/QuantumultX（★497）：QuantumultX 自用配置
+
+## 2026-12-26 上游更新
+
+- [deezertidal/QuantumultX-Rewrite] yfamily（1b39383）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（d555741）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（07fdc72）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（8dd019b）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（7e45815）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（0e0227f）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（7115af0）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（323e3c1）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（794b0c7）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（65b74d2）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（8156e40）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（1ee5ceb）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（e0798b7）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（b2ad8ab）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（3f7c169）：6 个文件变更
