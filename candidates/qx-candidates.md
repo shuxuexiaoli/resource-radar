@@ -787,3 +787,25 @@
 - [deezertidal/QuantumultX-Rewrite] yfamily（e0798b7）：6 个文件变更
 - [deezertidal/QuantumultX-Rewrite] yfamily（b2ad8ab）：6 个文件变更
 - [deezertidal/QuantumultX-Rewrite] yfamily（3f7c169）：6 个文件变更
+
+## 2026-12-27 上游更新
+
+- [deezertidal/QuantumultX-Rewrite] yfamily（579a8f5）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（f2cbae2）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（188f7e8）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（89b213b）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（3eb368c）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（2f9ae1e）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（6bddc84）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（03a52cf）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（4b367a1）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（76b4b34）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（cb1645f）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（aaf9e5b）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（8a9c384）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（fc4951f）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（8f9be7a）：6 个文件变更
+
+## 2026-12-27 新仓库候选
+
+- limbopro/Profiles4limbo（★3595）： 毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，mihomo Clash系列/flclash/在线订阅转换。
