@@ -1,6 +1,6 @@
 {
  "commits": {
-  "deezertidal/QuantumultX-Rewrite": "579a8f543306300d22329904d5999e74ef20cd37",
+  "deezertidal/QuantumultX-Rewrite": "ad86f653f341917e24c4a594ebbd3e85537039da",
   "yqc007/QuantumultX": "08eada498e940f8ec190fb4233a781d1628abc80",
   "NobyDa/Script": "0b8d083d444f4476700cb9d5d059c07b42da85eb",
   "Sliverkiss/QuantumultX": "89b9ae1c9e1554976464e6b56739fc80d390bdb1"
@@ -21,6 +21,7 @@
   "SunsetMkt/anti-ip-attribution",
   "TG-Twilight/AWAvenue-Ads-Rule",
   "ZenmoFeiShi/Qx",
+  "akiralereal/ifansclub-toolkit",
   "bigdargon/hostsVN",
   "curtinp118/QuantumultX",
   "deezertidal/deezertidal",

@@ -809,3 +809,25 @@
 ## 2026-12-27 新仓库候选
 
 - limbopro/Profiles4limbo（★3595）： 毒奶自用，懒人配置文件（Quantumult X）：去广告分流规则、blackmatrix7分流规则，mihomo Clash系列/flclash/在线订阅转换。
+
+## 2026-12-28 上游更新
+
+- [deezertidal/QuantumultX-Rewrite] yfamily（ad86f65）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（25e1cd1）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（213b560）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（b6a91d5）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（aa57ea0）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（8b61e35）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（ebcb9af）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（dcad5b8）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（1533636）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（cd6b3ef）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（a44a664）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（1ab668c）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（e169232）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（253fc4f）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（e9e1bd0）：6 个文件变更
+
+## 2026-12-28 新仓库候选
+
+- akiralereal/ifansclub-toolkit（★152）：iFansClub Toolkit · 多平台去广告模块、插件与规则集。支持 Shadowrocket（小火箭）、Surge、Loon 和 Quantumult X 一键导入，提供 Mihomo（Cl
