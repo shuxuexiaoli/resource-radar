@@ -831,3 +831,21 @@
 ## 2026-12-28 新仓库候选
 
 - akiralereal/ifansclub-toolkit（★152）：iFansClub Toolkit · 多平台去广告模块、插件与规则集。支持 Shadowrocket（小火箭）、Surge、Loon 和 Quantumult X 一键导入，提供 Mihomo（Cl
+
+## 2026-12-29 上游更新
+
+- [deezertidal/QuantumultX-Rewrite] yfamily（5b82420）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（d41946e）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（6e5e534）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（8230787）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（d7570c0）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（e759dc9）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（c19c00f）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（b3ffc32）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（4bf510f）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（5d20c53）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（2cfbcbc）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（64e794e）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（8ee4b32）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（5826db8）：6 个文件变更
+- [deezertidal/QuantumultX-Rewrite] yfamily（f36b2c8）：6 个文件变更
